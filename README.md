@@ -40,7 +40,7 @@
 ## 💼 Experience
 
 
-### **Technical Contributor**
+### **LLM Trainer**
 **Snorkel AI** *(Feb 2026 – Present)*
 
 - Contributed to AI and developer tooling.
