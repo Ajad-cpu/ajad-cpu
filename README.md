@@ -39,17 +39,11 @@
 
 ## 💼 Experience
 
-### **Full Stack Developer Intern**
-**Vagmine Tech Solutions** *(Jun 2026 – Present)*
-
-- Building React Native mobile applications.
-- Developing scalable full-stack features.
-- Working with modern frontend and backend technologies.
 
 ### **Technical Contributor**
 **Snorkel AI** *(Feb 2026 – Present)*
 
-- Contributing to AI and developer tooling.
+- Contributed to AI and developer tooling.
 - Working as a freelance technical contributor.
 
 ### **SDE Intern**
@@ -58,12 +52,6 @@
 - Developed backend services and REST APIs.
 - Built AI-powered RAG solutions using Python and Django.
 - Worked on scalable backend architecture.
-
-### **Associate Developer Intern**
-**Yukti Software** *(Jan 2026 – May 2026)*
-
-- Developed full-stack applications.
-- Worked with Java, Spring Boot, and modern web technologies.
 
 ---
 
